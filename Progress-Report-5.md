@@ -10,7 +10,9 @@ Additional configuration ensures that requests originating from trusted network 
 
 <img width="877" height="334" alt="image" src="https://github.com/user-attachments/assets/a1289a27-d453-43f2-8b27-b3df10587be2" />
 
+- Access via desktop. 
 
+<img width="2014" height="1110" alt="image" src="https://github.com/user-attachments/assets/ec078a7c-bea4-4c1a-bca0-7af3c44bea77" />
 
 
 ---
