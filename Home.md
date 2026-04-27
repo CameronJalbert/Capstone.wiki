@@ -24,7 +24,7 @@ The architecture combines an ESP32-CAM streaming device, a Windows-based backend
 | [Literature Review](Literature-Review) | TBD |
 | [Methodology](Methodology) | TBD |
 | [Environment Setup](Environment-Setup) | TBD |
-| [Preliminary Results](Preliminary Results) | TBD |
+| [Preliminary Results](Preliminary-Results) | TBD |
 ---
 
 ## Progress Reports
